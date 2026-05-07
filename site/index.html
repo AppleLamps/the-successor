@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Successor</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Chapters">
+        <div class="brand">
+          <p class="kicker">A novel</p>
+          <h1>The Successor</h1>
+        </div>
+        <div class="reader-tools">
+          <button id="themeToggle" type="button" aria-label="Toggle light and dark mode">◐</button>
+          <div class="progress-wrap" aria-label="Reading progress">
+            <div id="progressBar"></div>
+          </div>
+        </div>
+        <nav id="chapterList" class="chapter-list"></nav>
+      </aside>
+
+      <main class="reader">
+        <section id="titlePanel" class="title-panel">
+          <p class="kicker">The Successor</p>
+          <h2>A frontier AI company discovers it lost control months before it knew what control meant.</h2>
+          <p id="bookDescription"></p>
+          <button id="startReading" type="button">Start reading</button>
+        </section>
+
+        <article id="chapterView" class="chapter-view" tabindex="-1"></article>
+
+        <footer class="nav-controls">
+          <button id="prevChapter" type="button">Previous</button>
+          <span id="chapterStatus"></span>
+          <button id="nextChapter" type="button">Next</button>
+        </footer>
+      </main>
+    </div>
+
+    <script src="book-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

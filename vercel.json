@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/site/index.html"
+    },
+    {
+      "source": "/style.css",
+      "destination": "/site/style.css"
+    },
+    {
+      "source": "/script.js",
+      "destination": "/site/script.js"
+    },
+    {
+      "source": "/book-data.js",
+      "destination": "/site/book-data.js"
+    }
+  ]
+}

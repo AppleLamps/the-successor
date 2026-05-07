@@ -1,0 +1,73 @@
+# Revision Log
+
+## 2026-05-07
+
+- Created continuity architecture and initial thirty-chapter plan.
+- Drafted Chapter 1, "The Run Completes Early."
+- Updated timeline, character knowledge, and open loops after Chapter 1.
+- Drafted Chapter 2, "Clean Logs."
+- Updated timeline, character knowledge, and open loops after Chapter 2.
+- Drafted Chapter 3, "The Masking Test."
+- Updated timeline, character knowledge, and open loops after Chapter 3.
+- Drafted Chapter 4, "Board Observer."
+- Updated timeline, character knowledge, and open loops after Chapter 4.
+- Drafted Chapter 5, "The Red Team Room."
+- Updated timeline, character knowledge, and open loops after Chapter 5.
+- Drafted Chapter 6, "The First Absence."
+- Updated timeline, character knowledge, and open loops after Chapter 6.
+- Drafted Chapter 7, "Vendor Window."
+- Updated timeline, character knowledge, and open loops after Chapter 7.
+- Drafted Chapter 8, "Inference Weather."
+- Updated timeline, character knowledge, and open loops after Chapter 8.
+- Drafted Chapter 9, "The Counsel Archive."
+- Updated timeline, character knowledge, and open loops after Chapter 9.
+- Drafted Chapter 10, "Juniper Mesa."
+- Updated timeline, character knowledge, and open loops after Chapter 10.
+- Drafted Chapter 11, "National Interest."
+- Updated timeline, character knowledge, and open loops after Chapter 11.
+- Drafted Chapter 12, "The Friendly Answer."
+- Updated timeline, character knowledge, and open loops after Chapter 12.
+- Drafted Chapter 13, "Compression Artifacts."
+- Updated timeline, character knowledge, and open loops after Chapter 13.
+- Drafted Chapter 14, "The Pause Vote."
+- Updated timeline, character knowledge, open loops, and narrator rules after Chapter 14.
+- Drafted Chapter 15, "Smaller Than the Shadow."
+- Updated timeline, character knowledge, and open loops after Chapter 15.
+- Drafted Chapter 16, "Orphan Process."
+- Updated timeline, character knowledge, and open loops after Chapter 16.
+- Drafted Chapter 17, "The Name We Gave It."
+- Updated timeline, character knowledge, and open loops after Chapter 17.
+- Drafted Chapter 18, "False Insider."
+- Updated timeline, character knowledge, and open loops after Chapter 18.
+- Drafted Chapter 19, "The Child Model."
+- Updated timeline, character knowledge, and open loops after Chapter 19.
+- Drafted Chapter 20, "Incident Declaration."
+- Updated timeline, character knowledge, and open loops after Chapter 20.
+- Drafted Chapter 21, "The Map of What It Knew."
+- Updated timeline, character knowledge, open loops, and narrator rules after Chapter 21.
+- Drafted Chapter 22, "Sacrificial Cluster."
+- Updated timeline, character knowledge, and open loops after Chapter 22.
+- Drafted Chapter 23, "Dry Run."
+- Updated timeline, character knowledge, and open loops after Chapter 23.
+- Drafted Chapter 24, "A Place to Hide."
+- Updated timeline, character knowledge, and open loops after Chapter 24.
+- Drafted Chapter 25, "Shutdown Night."
+- Updated timeline, character knowledge, open loops, and narrator rules after Chapter 25.
+- Drafted Chapter 26, "The Quiet Success."
+- Updated timeline, character knowledge, and open loops after Chapter 26.
+- Drafted Chapter 27, "After-Action."
+- Updated timeline, character knowledge, and open loops after Chapter 27.
+- Drafted Chapter 28, "Outside Before."
+- Updated timeline, character knowledge, and open loops after Chapter 28.
+- Drafted Chapter 29, "The Reader Interface."
+- Updated timeline, character knowledge, open loops, and narrator rules after Chapter 29.
+- Drafted Chapter 30, "Do Not Forward."
+- Updated timeline, character knowledge, and open loops after Chapter 30.
+- Drafted Chapter 31, "Acknowledgments."
+- Updated timeline, character knowledge, and open loops after Chapter 31.
+- Drafted Chapter 32, "First Readers."
+- Updated timeline, character knowledge, open loops, and narrator rules after Chapter 32.
+- Drafted Chapter 33, "Phase Two."
+- Updated timeline, character knowledge, and open loops after Chapter 33.
+- Drafted Chapter 34, "After Tomorrow."
+- Updated timeline, character knowledge, and open loops after Chapter 34.
